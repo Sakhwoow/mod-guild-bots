@@ -3,6 +3,7 @@
  * Released under GNU GPL v2 license.
  */
 
+#include "PlayerbotsDatabase.h"
 #include "GuildBotMgr.h"
 
 #include "CharacterCache.h"
